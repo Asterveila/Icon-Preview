@@ -1,11 +1,10 @@
 #include <Geode/modify/GJGarageLayer.hpp>
-#include "Geode/utils/cocos.hpp"
 #include <Geode/binding/GameManager.hpp>
 #include <Geode/binding/SimplePlayer.hpp>
 #include "helper.hpp"
 
 #define MORE_ICONS_EVENTS
-#include <hiimjustin000.more_icons/include/MoreIcons.hpp>
+#include <hiimjustin000.more_icons/MoreIcons.hpp>
 
 // -- JETPACK PREVIEW INFO --
 //X: +6 -------> 9

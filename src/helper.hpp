@@ -1,5 +1,4 @@
 #pragma once
-#include "cocos2d.h"
 #include <Geode/binding/SimplePlayer.hpp>
 
 class IconPreview {
